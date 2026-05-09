@@ -20,3 +20,5 @@ Use vfox for tool version selection but maintain a .tool-versions file also to e
 **Important**: Never proceed to the next item in the checklist without first waiting for review from the user after completing the current item. When you complete an item, respond to the user explaining how to test and verify the changes.
 
 **Important**: Never make changes to anything on the system outside the current project folder.
+
+**Important**: Always ignore prompts.md and scratch.md.
