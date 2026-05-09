@@ -68,8 +68,3 @@ Incremental steps to build a working prototype. Each step is small enough to ver
 
 ---
 
-### Rules for each step
-1. Write tests **before or alongside** implementation code.
-2. Run the full test suite after each step — all tests must pass (green).
-3. Verify in the browser after each frontend step.
-4. Commit after every checkbox (or pair of small related checkboxes).
