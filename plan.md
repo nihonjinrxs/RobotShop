@@ -8,8 +8,8 @@ Scalability concerns are deferred. Focus is on a working end-to-end system with 
 
 ## Phase 0: Project Scaffolding & Tooling
 
-- [ ] **0.1 — Initialize frontend** — `npm create vite@latest` with React + TypeScript. Install MUI, Zustand, React Router.
-- [ ] **0.2 — Initialize backend** — Express + TypeScript project in `server/`. Add Prisma with PostgreSQL driver.
+- [x] **0.1 — Initialize frontend** — `npm create vite@latest` with React + TypeScript. Install MUI, Zustand, React Router.
+- [x] **0.2 — Initialize backend** — Express + TypeScript project in `server/`. Add Prisma with PostgreSQL driver.
 - [ ] **0.3 — Docker Compose** — `docker-compose.yml` with PostgreSQL service. Single command for local DB.
 - [ ] **0.4 — Linting & Formatting** — ESLint + Prettier config for both frontend and backend. Add lint/format scripts. Auto-format on save config.
 - [ ] **0.5 — Jest setup** — Jest config for backend unit/integration tests. Smoke test (`expect(1).toBe(1)`). Frontend test setup with Vitest + React Testing Library.
