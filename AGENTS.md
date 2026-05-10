@@ -7,7 +7,7 @@ This file references the project requirements and technology stack.
 
 When the user types go, read plan.md and find the first requirement or line that has not been worked on and begin working on it.
 
-Use vfox for tool version selection but maintain a .tool-versions file also to ensure other team members using asdf can work with this repo.
+Before you start, create a new branch on the git repo with a lowercase hyphenated brief name describing the work to be done. Use vfox for tool version selection but maintain a .tool-versions file also to ensure other team members using asdf can work with this repo.
 
 ### Rules for each step
 1. Write tests **before or alongside** implementation code.
