@@ -14,7 +14,7 @@ Before you start, create a new branch on the git repo with a lowercase hyphenate
 2. Run the full test suite after each step — all tests must pass (green).
 3. Autoformat code then run linting after each step and ensure no issues are shown.
 4. Verify in the browser after each frontend step.
-5. Update the checkbox in the Requirements file with a - when starting a task, and mark it complete with an x when the user has verified completion of the task.
+5. Update the checkbox in the Requirements file with a - when starting a task, and mark it complete with an x only after the user has verified completion of the task.
 6. Stop and check with the user after every checkbox (or pair of small related checkboxes).
 
 **Important**: Never proceed to the next item in the checklist without first waiting for review from the user after completing the current item. When you complete an item, respond to the user explaining how to test and verify the changes.

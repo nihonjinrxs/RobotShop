@@ -16,23 +16,28 @@ An inventory management system for robotics competition teams to track parts and
 ```bash
 # Install frontend dependencies
 cd client && npm install
-
-# Start the frontend dev server
-npm run dev
+# Install backend dependencies
+cd server && npm install
 ```
 
 ### Project structure
 
 ```
 client/       — React + TypeScript frontend (Vite)
-server/       — Express + TypeScript backend (coming soon)
+server/       — Express + TypeScript backend (Prisma + PostgreSQL)
 ```
 
 ### Scripts
 
 ```bash
-cd client
+# Frontend (client/)
 npm run dev      # Start dev server
 npm run build    # Type-check and build for production
+npm run lint     # Run ESLint
+
+# Backend (server/)
+npm run dev      # Start dev server with hot reload
+npm run build    # Type-check and compile
+npm run test     # Run tests
 npm run lint     # Run ESLint
 ```
