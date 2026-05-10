@@ -5,9 +5,11 @@ This file references the project requirements and technology stack.
 - Requirements: [requirements.md](./requirements.md)
 - Technology Stack: [techstack.md](./techstack.md)
 
-When the user types go, read plan.md and find the first requirement or line that has not been worked on and begin working on it.
+When the user types go, read plan.md and find the first requirement or line that has not been completed and begin working on it. If the requirement has been marked started with a - then first evaluate what has already been done and continue the work from where it was left.
 
-Before you start, create a new branch on the git repo with a lowercase hyphenated brief name describing the work to be done. Use vfox for tool version selection but maintain a .tool-versions file also to ensure other team members using asdf can work with this repo.
+Before you start working on a requirement that has not yet been started, create a new branch on the git repo with a lowercase hyphenated brief name describing the work to be done and including the requirement number. If you are continuing work for a requirement that has been started already, find the branch related to that work and use it.
+
+Use vfox for tool version selection but maintain a .tool-versions file also to ensure other team members using asdf can work with this repo.
 
 ### Rules for each step
 1. Write tests **before or alongside** implementation code.
